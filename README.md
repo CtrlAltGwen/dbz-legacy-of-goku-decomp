@@ -1,5 +1,10 @@
 # Dragon Ball Z: The Legacy of Goku
 
+![GBA · ALGP](.github/badges/cart.svg)
+![C + ARM/Thumb](.github/badges/code.svg)
+![Source only](.github/badges/chip.svg)
+[![Noncommercial](.github/badges/heart.svg)](LICENSE)
+
 A source-only decompilation of the European Game Boy Advance release
 (`ALGP`, revision 0). The engine is written in C and ARM/Thumb assembly.
 Function and field names reflect observed behavior and may change.
@@ -51,3 +56,12 @@ their original addresses. The build does not verify a byte-for-byte ROM match.
 ## Acknowledgments
 
 AI tools provided substantial help with code review, formatting and documentation.
+
+## License
+
+You can use, modify and share CtrlAltGwen’s original contributions for
+noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+When sharing a copy, include the license or its URL and retain any required notices.
+
+This license grants no rights to the original game code, ROMs, graphics,
+audio, dialogue or trademarks.
