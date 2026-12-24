@@ -17,6 +17,27 @@ This compiles each source file into an object in `build/`. Run `make clean`
 to remove the output. The repository excludes game data, graphics, dialogue,
 music and video, so the build stops before linking a playable ROM.
 
+## Extract graphics
+
+Use Python 3 and Pillow with your own unmodified European ROM (ALGP revision 0).
+On Debian or Ubuntu, run these commands from the repository root:
+
+```sh
+sudo apt install python3-pil
+python3 tools/extract_graphics.py /path/to/eu.gba
+```
+
+The script verifies the ROM before writing anything. The expected SHA-256 is
+`269fe6686faa216567c7f1ce4c173a515d9b67450473daaa0d59fce26d8597e7`.
+
+The output in `assets/` includes 1,252 PNGs covering screens, fonts, portraits,
+sprite sheets, icons, map tiles and collision masks. Map folders also contain
+BGR555 palettes and CSV layers. Shared graphics are saved once. Hexadecimal
+filenames refer to GBA addresses.
+
+Git ignores `assets/`. Move this folder before running the script again to
+preserve local edits. Extraction is optional and does not change the build.
+
 ## Reading the code
 
 Start with `src/game.c` for the scene loop and `src/scene_methods.s` for the
