@@ -1,0 +1,9 @@
+/build/
+/reference/
+/assets/
+/data/
+*.gba
+*.sav
+*.elf
+*.o
+*.bin
