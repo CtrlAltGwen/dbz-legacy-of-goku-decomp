@@ -23,3 +23,15 @@ clean:
 	rm -rf build
 
 -include $(C_OBJECTS:.o=.d)
+
+REFERENCE ?= ../reference/legacy-of-goku.gba
+.PHONY: rom
+rom: build/reset.bin build/irq.bin build/entry.bin build/mixer.bin build/indirect.bin build/heap.bin
+	python3 tools/rebuild.py "$(REFERENCE)"
+
+build/%.bin: build/%.o
+	$(CROSS)objcopy -O binary -j .text $< $@
+
+build/mixer.bin: build/mixer.o
+	$(CROSS)ld -Ttext=0x080089ec -e mix_side --defsym=mix_frame=0x0800ae0d $< -o build/mixer.elf
+	$(CROSS)objcopy -O binary -j .text build/mixer.elf $@

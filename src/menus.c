@@ -874,7 +874,7 @@ static void step_number(volatile u8 *value, u16 keys, unsigned max) {
     if (keys & KEY_RIGHT && *value < max)
         *value = *value + 1;
 }
-#define MAPS ((const u32 *const *)ROM_ADDR(cartes))
+#define MAPS ((const u32 *const *)ROM_ADDR(maps))
 #define KEY_R 0x100
 #define KEY_L 0x200
 // Sequencer state from audio.c.

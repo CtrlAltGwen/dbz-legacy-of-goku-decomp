@@ -1,0 +1,84 @@
+address,name,type,count,description
+08010314,entry_menu_main_a,entry,1,entry menu main a
+08010318,frame_menu_main,rect,1,frame menu main
+08010320,menu_main,menu,1,menu main
+0801034c,frame_menu_debug,rect,1,frame menu debug
+08010354,menu_debug,menu,1,menu debug
+08010384,frame_startup,rect,1,frame startup
+0801038c,frames_pause,rect,4,frames pause
+080103ac,menus_pause,menu,2,menus pause
+08010404,frame_quests,rect,1,frame quests
+0801040c,menu_quests,menu,1,menu quests
+08010438,frame_inventory,rect,1,frame inventory
+08010440,menu_inventory,menu,1,menu inventory
+08010470,frame_attacks,rect,1,frame attacks
+08010478,menu_attacks,menu,1,menu attacks
+080104a8,frames_save,rect,2,frames save
+080104b8,menu_save,menu,1,menu save
+080104f4,frame_credits,rect,1,frame credits
+080104fc,default_box,point,1,default box
+08010c40,frame_options,rect,1,frame options
+08010c54,menu_options,menu,1,menu options
+08010cc8,hud_icons_transformation,ptr,7,hud icons transformation
+08010ce4,hud_bar_energy,u32,132,hud bar energy
+08010ef4,hud_bar_health,u32,132,hud bar health
+08011104,behaviors_hud,behavior,3,behaviors hud
+0801114e,frames_message,rect,2,frames message
+08011160,behaviors_portrait,behavior,2,behaviors portrait
+08011188,levels,level,26,levels
+08011328,behaviors_objects,behavior,2,behaviors objects
+08011350,directions_pursuit,s8,12,directions pursuit
+0801135c,behaviors_partner,behavior,2,behaviors partner
+08011384,speeds,s16,8,speeds
+08011394,speeds_text,s32,3,speeds text
+080113a8,notes,u32,120,notes
+08011588,ascent_fine,u16,64,ascent fine
+08011608,ascent,u16,256,ascent
+08011808,descent_fine,u16,64,descent fine
+08011888,descent,u16,256,descent
+08011a88,sine,s8,64,sine
+08011ae0,behavior_object_pose,behavior,1,behavior object pose
+08011af4,screen,rect,2,screen
+08011b04,behavior_object_fly,behavior,1,behavior object fly
+08011b18,shots_definitions,ptr,3,shots definitions
+08011b24,shots_behaviors,ptr,3,shots behaviors
+08011b30,offsets_shot,offset,4,offsets shot
+08011b48,paths_shot,point,8,paths shot
+08011b68,movements_a,point,8,movements a
+08011b88,movements_b,point,8,movements b
+08011ba8,movements_c,point,8,movements c
+08011bc8,offsets_charge,point,4,offsets charge
+08011bd8,palette_hit,u16,16,palette hit
+08011bf8,behaviors_hit,behavior,17,behaviors hit
+08011d4c,shots_resources,ptr,4,shots resources
+08011d5f,entries_loading,entry,2,entries loading
+08011d66,frame_loading,rect,1,frame loading
+08011d70,menu_loading,menu,1,menu loading
+08011d9c,directions_gaze,u32,4,directions gaze
+08011dac,directions_pas,s8,12,directions pas
+08011db8,pas,point,4,pas
+08011dc8,behaviors_blinking,behavior,2,behaviors blinking
+080122ac,frame_languages,rect,1,frame languages
+080188c0,entries_attacks,entry,2,entries attacks
+0815a82c,fighters_per_actor,s8,109,fighters per actor
+0815a899,characters_per_actor,s8,109,characters per actor
+0818ceb4,behaviors_obstacles,behavior,15,behaviors obstacles
+0818e678,behaviors_followers,behavior,2,behaviors followers
+08191604,behaviors_hero,behavior,21,behaviors hero
+08191890,tiles_pointer,u8,32,tiles pointer
+081918b0,colors_pointer,u16,16,colors pointer
+081f12cc,entries_inventory,entry,2,entries inventory
+081f42cc,entries_pause,entry,14,entries pause
+08560fde,entries_options,entry,5,entries options
+08568f88,behaviors_scripts,behavior,16,behaviors scripts
+0856a79c,entries_quests,entry,2,entries quests
+0856a7a2,entries_save,entry,3,entries save
+085e9d18,entries_menu_main,entry,2,entries menu main
+085e9dd4,objects,object,38,objects
+085ea178,behaviors_wander,behavior,2,behaviors wander
+085ea8d0,entries_debug,entry,5,entries debug
+086f46d4,states_combat,u32,8,states combat
+086f46f4,movements_combat,u32,3,movements combat
+087e4a08,eeprom_4k,u32,3,eeprom 4k
+087e4a14,eeprom_64k,u32,3,eeprom 64k
+087e4a20,delay_write,u16,1,delay write

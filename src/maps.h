@@ -1,7 +1,7 @@
 #ifndef MAPS_H
 #define MAPS_H
 // Map descriptor table.
-extern const unsigned char cartes[];
+extern const unsigned char maps[];
 void load_map(unsigned id, const void *position);
 void reset_map_objects(void);
 void setup_map_display(void);

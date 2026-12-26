@@ -313,7 +313,7 @@ void load_map(unsigned id, const void *position) {
     *(u32 *)0x03000048 = *(const u32 *)position;
     clear_player_link();
     WORLD.id = id;
-    const MapData *map = ((const MapData **)ROM_ADDR(cartes))[id];
+    const MapData *map = ((const MapData **)ROM_ADDR(maps))[id];
     WORLD.data = map;
     WORLD.extras = map->extras;
     WORLD.screens = map->screens;

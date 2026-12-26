@@ -8,3 +8,6 @@
 *.o
 *.bin
 /.extract-*/
+/editable/
+__pycache__/
+/editable-backup/
